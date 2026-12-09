@@ -1,0 +1,172 @@
+[
+ {
+  "county": "lexington",
+  "parcel": "005424-01-008",
+  "gross_ac": 3.76,
+  "frontage_ft": 829,
+  "envelope_ac": 3.21,
+  "fit_sf": 48000,
+  "fit_far": 0.293,
+  "note": "County ID; neighbors Intensive/town -> no code buffer; 20 ft street-tree strip, 10 ft practical edge",
+  "angle": 5,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005498-05-003",
+  "gross_ac": 4.31,
+  "frontage_ft": 403,
+  "envelope_ac": 3.73,
+  "fit_sf": 60500,
+  "fit_far": 0.322,
+  "note": "County ID; neighbors Intensive/town",
+  "angle": 20,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   7750,
+   6750,
+   5500,
+   5500,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005596-02-037",
+  "gross_ac": 4.12,
+  "frontage_ft": 603,
+  "envelope_ac": 3.58,
+  "fit_sf": 57250,
+  "fit_far": 0.319,
+  "note": "County ID; neighbors Intensive/town",
+  "angle": 90,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   11250,
+   11250,
+   9750,
+   7500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-03-067",
+  "gross_ac": 3.16,
+  "frontage_ft": 0,
+  "envelope_ac": 2.78,
+  "fit_sf": 44000,
+  "fit_far": 0.32,
+  "note": "County ID; no frontage found (access unresolved)",
+  "angle": 170,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   9000,
+   8750,
+   7250,
+   7000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "007600-02-017",
+  "gross_ac": 4.17,
+  "frontage_ft": 343,
+  "envelope_ac": 3.05,
+  "fit_sf": 43750,
+  "fit_far": 0.241,
+  "note": "County ID; grandfathered houses nearby get 'R' protection: Trade Enterprises setback 75 ft (37.5 with total screening)",
+  "angle": 110,
+  "buildings": 5,
+  "sizes": [
+   10500,
+   9750,
+   9500,
+   9000,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0319000101100",
+  "gross_ac": 2.99,
+  "frontage_ft": 422,
+  "envelope_ac": 2.28,
+  "fit_sf": 41250,
+  "fit_far": 0.317,
+  "note": "Simpsonville B-I: 20/20/20; 10 ft residential buffer + 6 ft fence inside setback; 10% open space",
+  "angle": 110,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   8750,
+   8500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530050101601",
+  "gross_ac": 4.91,
+  "frontage_ft": 2114,
+  "envelope_ac": 2.41,
+  "fit_sf": 23000,
+  "fit_far": 0.108,
+  "note": "County I-1: 50 ft from street ROW, 25 side/rear",
+  "angle": 120,
+  "buildings": 4,
+  "sizes": [
+   6500,
+   6250,
+   5250,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530030100200",
+  "gross_ac": 3.28,
+  "frontage_ft": 755,
+  "envelope_ac": 2.08,
+  "fit_sf": 32500,
+  "fit_far": 0.227,
+  "note": "Greer ML: 50 front, 25 side/rear",
+  "angle": 0,
+  "buildings": 3,
+  "sizes": [
+   11000,
+   11000,
+   10500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0547030100149",
+  "gross_ac": 3.35,
+  "frontage_ft": 0,
+  "envelope_ac": 2.45,
+  "fit_sf": 41000,
+  "fit_far": 0.281,
+  "note": "Only if rezoned to S-1: 45 front, 25 side, 20 rear (25 used)",
+  "angle": 165,
+  "buildings": 5,
+  "sizes": [
+   8250,
+   8250,
+   8250,
+   8250,
+   8000
+  ]
+ }
+]

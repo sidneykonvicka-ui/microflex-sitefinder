@@ -1,0 +1,857 @@
+[
+ {
+  "county": "lexington",
+  "parcel_id": "005424-01-008",
+  "market": "Columbia",
+  "address": "834 S Lake Dr, Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 3.78,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.76,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "HOOK ANITA KAYE ETALS",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "prop_type",
+    "value": "Legal res in commercial zoned area",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "water_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "nwi_share",
+    "value": 0,
+    "source": "USFWS NWI wetlands service",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 10,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "status",
+    "value": "listed (Trinity Partners, unpriced)",
+    "source": "crexi.com/properties/2140667",
+    "source_date": "2026-12-09",
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "asking_price",
+    "value": 1200000,
+    "source": "crexi.com/properties/1526840 (older listing)",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "zoning",
+    "value": "Commercial",
+    "source": "loopnet.ca/Listing/834-S-Lake-Dr-Lexington-SC/37271210",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "traffic_vpd",
+    "value": 23800,
+    "source": "listing",
+    "source_date": null,
+    "evidence": "broker_claim"
+   }
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel_id": "005498-05-002",
+  "market": "Columbia",
+  "address": "Industrial Blvd at SC-6 / I-20 Exit 55, Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 4.08,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 4.2,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "KRUT PROPERTIES LLC",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2022-08-04 $190,000",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "water_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 16,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel_id": "005498-05-003",
+  "market": "Columbia",
+  "address": "153 Industrial Blvd, Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 4.38,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 4.32,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "QUEEN STREET LLC",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2018-10-17 $200,000",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "water_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 22,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel_id": "005596-02-037",
+  "market": "Columbia",
+  "address": "Dooley Rd at US-1 / I-20 Exit 58, Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 4.24,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 4.12,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "HARMAN PAUL E ETALS",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2022 $5 (non-arm's-length)",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "water_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 6,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel_id": "004498-03-067",
+  "market": "Columbia",
+  "address": "Cedar Rd / Augusta Hwy (US-1), Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 3.2,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.16,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "MATHIAS F TILLMAN III",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "water_250ft",
+    "value": "Town of Lexington",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 10,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel_id": "0319000101100",
+  "market": "Greenville-Spartanburg",
+  "address": "Richardson St (Park 276 East), Simpsonville",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "B-I (City of Simpsonville)",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.0,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "DJD SOUTHEAST REAL ESTATE HOLDINGS",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2024-06-12 $425,000",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "nwi_share",
+    "value": 0,
+    "source": "USFWS NWI wetlands service",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 24,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sewer",
+    "value": "City of Simpsonville sewer district (no line-level data)",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "inference"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel_id": "0547030100149",
+  "market": "Greenville-Spartanburg",
+  "address": "1465 Woodruff Rd, Greenville",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "C-3",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.37,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "JCW GREENVILLE PLASMA LLC",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2017-02-28 $1,800,000",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "nwi_share",
+    "value": 0,
+    "source": "USFWS NWI wetlands service",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "status",
+    "value": "listed",
+    "source": "crexi.com/properties/2009417",
+    "source_date": "2026-06-13",
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "asking_price",
+    "value": 1945000,
+    "source": "crexi.com/properties/2009417",
+    "source_date": "2026-06-13",
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "sewer",
+    "value": "Metro sewer subdistrict (no line-level data)",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "inference"
+   }
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel_id": "0530030100200",
+  "market": "Greenville-Spartanburg",
+  "address": "2691 E Phillips Rd, Greer (listed as 2961)",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "ML (City of Greer)",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.32,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "JCMA HOLDINGS LLC",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2026-04-24 $5 from WENKER INC",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "nwi_share",
+    "value": 0.048,
+    "source": "USFWS NWI wetlands service",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 44,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "status",
+    "value": "listed",
+    "source": "showcase.com/2961-e-phillips-rd-greer-sc-29650/36517267",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "status",
+    "value": "likely transferred off market (deed 2026-04-24)",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "inference"
+   },
+   {
+    "field": "asking_price",
+    "value": 432000,
+    "source": "showcase.com listing",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "approvals",
+    "value": "site plan approval for 35,000 SF building",
+    "source": "listing (Lee & Associates)",
+    "source_date": null,
+    "evidence": "broker_claim"
+   }
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel_id": "0530050101601",
+  "market": "Greenville-Spartanburg",
+  "address": "207 Shelter Dr, Greer",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "I-1",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 3.8,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 4.96,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "JJS PROPERTY GROUP LLC",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2022-06-02 $535,000",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "relief_ft",
+    "value": 32,
+    "source": "county contours",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "availability",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   },
+   {
+    "field": "asking_price",
+    "value": "unknown",
+    "source": "no listing found",
+    "source_date": "2026-12-09",
+    "evidence": "unknown"
+   }
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel_id": "0530070100900",
+  "market": "Greenville-Spartanburg",
+  "address": "47 Pelham Davis Cir, Greenville",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "I-1",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_gis",
+    "value": 3.37,
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "owner",
+    "value": "TRANSPORTATION ON DEMAND INC",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "last_sale",
+    "value": "2024-09 $74,750",
+    "source": "Greenville County GIS (gcgis.org)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "sfha_share",
+    "value": 0.43,
+    "source": "County SFHA flood layer",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "asking_price",
+    "value": 260000,
+    "source": "commercialsearch.com 47-pelham-davis-circle",
+    "source_date": "2026-04-27",
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "asking_price",
+    "value": 210000,
+    "source": "commercialcafe.com 47-pelham-davis-circle",
+    "source_date": "2026-06-17",
+    "evidence": "broker_claim"
+   }
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel_id": "005200-01-001",
+  "market": "Columbia",
+  "address": "2535 Augusta Hwy, Lexington",
+  "run_date": "2026-12-09",
+  "observations": [
+   {
+    "field": "zoning",
+    "value": "RD",
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "acres_record",
+    "value": 3.03,
+    "source": "Lexington County GIS (maps.lex-co.com)",
+    "source_date": "2026-12-09",
+    "evidence": "verified"
+   },
+   {
+    "field": "zoning",
+    "value": "ID",
+    "source": "crexi.com/properties/776356",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "acres_record",
+    "value": 3.23,
+    "source": "crexi.com/properties/776356",
+    "source_date": null,
+    "evidence": "broker_claim"
+   },
+   {
+    "field": "asking_price",
+    "value": 1500000,
+    "source": "crexi.com/properties/776356",
+    "source_date": null,
+    "evidence": "broker_claim"
+   }
+  ]
+ }
+]

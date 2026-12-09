@@ -1,0 +1,179 @@
+{
+ "005424-01-008": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Town of Lexington",
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "ID",
+   "LEX"
+  ],
+  "overlays": {
+   "transitional_buffer": [
+    "yes"
+   ],
+   "neighborhood_appearance": [
+    "yes"
+   ],
+   "central_district": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "S Lake Dr: 1",
+   "Vera Rd: 3"
+  ]
+ },
+ "005498-05-002": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Town of Lexington"
+  ],
+  "county_zoning": [
+   "LEX"
+  ],
+  "overlays": {
+   "transitional_buffer": [
+    "yes"
+   ],
+   "central_district": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "Industrial Dr: 1",
+   "Vera Rd: 3"
+  ]
+ },
+ "005498-05-003": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Town of Lexington",
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "ID",
+   "LEX"
+  ],
+  "overlays": {
+   "transitional_buffer": [
+    "yes"
+   ],
+   "neighborhood_appearance": [
+    "yes"
+   ],
+   "central_district": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "Industrial Dr: 1"
+  ]
+ },
+ "005596-02-037": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Town of Lexington",
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "ID",
+   "LEX"
+  ],
+  "overlays": {
+   "neighborhood_appearance": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "Dooley Rd: 2"
+  ]
+ },
+ "004498-03-067": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "ID"
+  ],
+  "overlays": {
+   "neighborhood_appearance": [
+    "yes"
+   ]
+  },
+  "roads": []
+ },
+ "003500-04-040": {
+  "zoning_field": "ID",
+  "municipality": [
+   "Town of Lexington",
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "ID",
+   "LEX"
+  ],
+  "overlays": {
+   "transitional_buffer": [
+    "yes"
+   ],
+   "neighborhood_appearance": [
+    "yes"
+   ],
+   "central_district": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "Sunset Blvd: 1"
+  ]
+ },
+ "007600-02-017": {
+  "zoning_field": "RD",
+  "municipality": [
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "A",
+   "ID"
+  ],
+  "overlays": {
+   "neighborhood_appearance": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "New Orangeburg Rd: 2",
+   "S Lake Dr: 1"
+  ]
+ },
+ "005200-01-001": {
+  "zoning_field": "RD",
+  "municipality": [
+   "Unincorporated"
+  ],
+  "county_zoning": [
+   "A",
+   "ID",
+   "L",
+   "RD"
+  ],
+  "overlays": {
+   "transitional_buffer": [
+    "yes"
+   ],
+   "neighborhood_appearance": [
+    "yes"
+   ],
+   "central_district": [
+    "yes"
+   ]
+  },
+  "roads": [
+   "Hollingsworth Way: 3",
+   "Jamestowne Ct: 3"
+  ]
+ }
+}

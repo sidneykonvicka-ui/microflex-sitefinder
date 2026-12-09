@@ -1,0 +1,58 @@
+{
+ "005424-01-008": {
+  "ring_zoning": {
+   "LEX": 0.86,
+   "ID": 0.14
+  },
+  "boundary_ft_within_150ft_of_restrictive": 0,
+  "perimeter_ft": 1781,
+  "improved_residential_neighbors_150ft": []
+ },
+ "005498-05-003": {
+  "ring_zoning": {
+   "LEX": 0.97,
+   "ID": 0.04
+  },
+  "boundary_ft_within_150ft_of_restrictive": 0,
+  "perimeter_ft": 2373,
+  "improved_residential_neighbors_150ft": []
+ },
+ "005596-02-037": {
+  "ring_zoning": {
+   "ID": 0.45,
+   "LEX": 0.55
+  },
+  "boundary_ft_within_150ft_of_restrictive": 0,
+  "perimeter_ft": 2049,
+  "improved_residential_neighbors_150ft": []
+ },
+ "004498-03-067": {
+  "ring_zoning": {
+   "ID": 1.0
+  },
+  "boundary_ft_within_150ft_of_restrictive": 0,
+  "perimeter_ft": 1828,
+  "improved_residential_neighbors_150ft": []
+ },
+ "007600-02-017": {
+  "ring_zoning": {
+   "RD": 0.03,
+   "A": 0.18,
+   "ID": 0.79
+  },
+  "boundary_ft_within_150ft_of_restrictive": 217,
+  "perimeter_ft": 2454,
+  "improved_residential_neighbors_150ft": [
+   "007600-02-014",
+   "007600-02-109",
+   "007600-03-005",
+   "007600-03-079",
+   "007600-03-082",
+   "007600-03-084",
+   "007600-03-098",
+   "007617-02-002",
+   "007617-02-005",
+   "007617-04-009"
+  ]
+ }
+}
