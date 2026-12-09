@@ -7,3 +7,5 @@ __pycache__/
 inbox/*
 !inbox/README.md
 data/costar/
+docs/andy/*.pdf
+docs/andy/*.html
