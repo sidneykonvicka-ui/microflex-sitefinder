@@ -9,6 +9,7 @@ from shapely.geometry import shape, box, Polygon, MultiPolygon
 from shapely.ops import unary_union, transform
 from shapely import affinity
 LEX = "https://maps.lex-co.com/agstserver/rest/services/Property/MapServer/4"
+LEXZ = "https://maps.lex-co.com/agstserver/rest/services/PlanZoning/MapServer/6"
 GVL = "https://www.gcgis.org/arcgis3/rest/services/GCGIA/GCGIA_FeatureAccess/FeatureServer/10"
 def fetch(url, where=None, env=None, fields="*"):
     p = dict(f="geojson", outSR=4326, outFields=fields, returnGeometry="true")
@@ -68,28 +69,39 @@ SITES = [
  ("greenville", "0530030100200", 50, 25, 0, "Greer ML: 50 front, 25 side/rear"),
  ("greenville", "0547030100149", 45, 25, 0, "Only if rezoned to S-1: 45 front, 25 side, 20 rear (25 used)"),
 ]
-out = []
-for county, pid, front, side, resi, note in SITES:
-    url, key = (LEX, "TMS") if county == "lexington" else (GVL, "PIN")
-    f = fetch(url, where=f"{key}='{pid}'")[0]
-    P4 = shape(f["geometry"]); c = P4.centroid
-    b = P4.buffer(0.002).bounds
-    nb = [n for n in fetch(url, env=b, fields=key + (",PropTypeDesc" if county == "lexington" else ",LANDUSE")) if n["properties"][key] != pid]
-    P = to_ft(P4, c.y, c.x)
-    N = [to_ft(shape(n["geometry"]), c.y, c.x) for n in nb if n.get("geometry")]
-    shared = unary_union([n.buffer(6) for n in N]) if N else Polygon()
-    frontage = P.boundary.difference(shared)
-    E = P.buffer(-side)
-    if frontage.length > 20: E = E.difference(frontage.buffer(front))
-    if resi and county == "lexington":
-        R = [to_ft(shape(n["geometry"]), c.y, c.x) for n in nb if n.get("geometry") and "RESIDENTIAL - IMPROVED" in (n["properties"].get("PropTypeDesc") or "")]
-        if R: E = E.difference(unary_union(R).buffer(resi))
-    if county == "greenville" and pid == "0319000101100": pass  # open space 10% is met by setbacks + detention area
-    E = E.buffer(0)
-    sf, d = fit(E, P.area)
-    rec = dict(county=county, parcel=pid, gross_ac=round(P.area / 43560, 2), frontage_ft=round(frontage.length),
-               envelope_ac=round(E.area / 43560, 2), fit_sf=round(sf), fit_far=round(sf / P.area, 3), note=note, **(d or {}))
-    out.append(rec); print(json.dumps(rec))
-json.dump(out, open("data/testfit.json", "w"), indent=1)
+def run(sites, out_path="data/testfit.json"):
+    out = []
+    for county, pid, front, side, resi, note in sites:
+        url, key = (LEX, "TMS") if county == "lexington" else (GVL, "PIN")
+        f = fetch(url, where=f"{key}='{pid}'")[0]
+        P4 = shape(f["geometry"]); c = P4.centroid
+        b = P4.buffer(0.002).bounds
+        nb = [n for n in fetch(url, env=b, fields=key + (",PropTypeDesc" if county == "lexington" else ",LANDUSE")) if n["properties"][key] != pid]
+        P = to_ft(P4, c.y, c.x)
+        N = [to_ft(shape(n["geometry"]), c.y, c.x) for n in nb if n.get("geometry")]
+        shared = unary_union([n.buffer(6) for n in N]) if N else Polygon()
+        frontage = P.boundary.difference(shared)
+        E = P.buffer(-side)
+        if frontage.length > 20: E = E.difference(frontage.buffer(front))
+        if resi and county == "lexington":
+            R = [to_ft(shape(n["geometry"]), c.y, c.x) for n in nb if n.get("geometry") and "RESIDENTIAL - IMPROVED" in (n["properties"].get("PropTypeDesc") or "")]
+            if R: E = E.difference(unary_union(R).buffer(resi))
+        # Sec. 23.61: edges that adjoin a Restrictive district (R1,R2,R3,D,RA,RD) get the R requirements too
+        Z = [to_ft(shape(z["geometry"]), c.y, c.x) for z in fetch(LEXZ, env=b, fields="NameAbbr")
+             if z.get("geometry") and z["properties"].get("NameAbbr") in ("R1", "R2", "R3", "D", "RA", "RD")]
+        if Z: E = E.difference(unary_union(Z).buffer(resi))
+        if county == "greenville" and pid == "0319000101100": pass  # open space 10% is met by setbacks + detention area
+        E = E.buffer(0)
+        sf, d = fit(E, P.area)
+        rec = dict(county=county, parcel=pid, gross_ac=round(P.area / 43560, 2), frontage_ft=round(frontage.length),
+                   envelope_ac=round(E.area / 43560, 2), fit_sf=round(sf), fit_far=round(sf / P.area, 3), note=note, **(d or {}))
+        out.append(rec); print(json.dumps(rec))
+    json.dump(out, open(out_path, "w"), indent=1)
+    return out
+
+
+if __name__ == "__main__":
+    run(SITES)
+
 # stalls in front of units: ~2 per 20-ft unit frontage, i.e. ~2 per 1,000 SF, above every code ratio found except
 # Simpsonville "Service, Construction" (1 per 300 SF).

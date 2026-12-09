@@ -6,3 +6,4 @@ __pycache__/
 # Listing exports (CoStar etc.) stay local: licensed data
 inbox/*
 !inbox/README.md
+data/costar/
