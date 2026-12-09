@@ -1,0 +1,3325 @@
+[
+ {
+  "county": "lexington",
+  "parcel": "004300-03-024",
+  "gross_ac": 2.89,
+  "frontage_ft": 484,
+  "envelope_ac": 2.22,
+  "fit_sf": 34750,
+  "fit_far": 0.276,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 130,
+  "buildings": 4,
+  "sizes": [
+   11250,
+   9750,
+   7750,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003500-04-040",
+  "gross_ac": 3.3,
+  "frontage_ft": 339,
+  "envelope_ac": 2.66,
+  "fit_sf": 41000,
+  "fit_far": 0.286,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 5,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005498-05-003",
+  "gross_ac": 4.31,
+  "frontage_ft": 403,
+  "envelope_ac": 3.73,
+  "fit_sf": 60500,
+  "fit_far": 0.322,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 20,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   7750,
+   6750,
+   5500,
+   5500,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-03-067",
+  "gross_ac": 3.16,
+  "frontage_ft": 0,
+  "envelope_ac": 2.78,
+  "fit_sf": 44000,
+  "fit_far": 0.32,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 170,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   9000,
+   8750,
+   7250,
+   7000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005596-02-037",
+  "gross_ac": 4.12,
+  "frontage_ft": 603,
+  "envelope_ac": 3.58,
+  "fit_sf": 57250,
+  "fit_far": 0.319,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 90,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   11250,
+   11250,
+   9750,
+   7500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005596-02-036",
+  "gross_ac": 2.45,
+  "frontage_ft": 212,
+  "envelope_ac": 2.08,
+  "fit_sf": 37000,
+  "fit_far": 0.347,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 105,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   6500,
+   6500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005499-05-003",
+  "gross_ac": 2.55,
+  "frontage_ft": 289,
+  "envelope_ac": 1.54,
+  "fit_sf": 24750,
+  "fit_far": 0.223,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 85,
+  "buildings": 4,
+  "sizes": [
+   6250,
+   6250,
+   6250,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004496-01-014",
+  "gross_ac": 2.87,
+  "frontage_ft": 0,
+  "envelope_ac": 2.49,
+  "fit_sf": 44250,
+  "fit_far": 0.354,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 120,
+  "buildings": 6,
+  "sizes": [
+   8250,
+   8250,
+   7500,
+   7000,
+   6750,
+   6500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004300-03-145",
+  "gross_ac": 5.38,
+  "frontage_ft": 742,
+  "envelope_ac": 4.27,
+  "fit_sf": 64000,
+  "fit_far": 0.273,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 6,
+  "sizes": [
+   11750,
+   11750,
+   11500,
+   11500,
+   8750,
+   8750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005497-01-011",
+  "gross_ac": 7.03,
+  "frontage_ft": 849,
+  "envelope_ac": 3.98,
+  "fit_sf": 50500,
+  "fit_far": 0.165,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 45,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   11500,
+   8750,
+   6750,
+   6500,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005496-04-023",
+  "gross_ac": 2.95,
+  "frontage_ft": 645,
+  "envelope_ac": 2.13,
+  "fit_sf": 30000,
+  "fit_far": 0.233,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 135,
+  "buildings": 4,
+  "sizes": [
+   9250,
+   8500,
+   6250,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005499-06-009",
+  "gross_ac": 7.33,
+  "frontage_ft": 134,
+  "envelope_ac": 0.0,
+  "fit_sf": 0,
+  "fit_far": 0.0,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts"
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-02-026",
+  "gross_ac": 7.03,
+  "frontage_ft": 1464,
+  "envelope_ac": 5.59,
+  "fit_sf": 61250,
+  "fit_far": 0.2,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 20,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   9000,
+   8750,
+   8000,
+   6250,
+   5250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004499-01-042",
+  "gross_ac": 5.85,
+  "frontage_ft": 0,
+  "envelope_ac": 3.03,
+  "fit_sf": 45500,
+  "fit_far": 0.179,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 90,
+  "buildings": 6,
+  "sizes": [
+   8500,
+   8500,
+   8000,
+   8000,
+   7000,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004497-03-001",
+  "gross_ac": 5.83,
+  "frontage_ft": 898,
+  "envelope_ac": 5.15,
+  "fit_sf": 77500,
+  "fit_far": 0.305,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 45,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   9250,
+   8750,
+   6500,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004496-02-034",
+  "gross_ac": 5.39,
+  "frontage_ft": 0,
+  "envelope_ac": 4.52,
+  "fit_sf": 74000,
+  "fit_far": 0.315,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 20,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   11500,
+   7250,
+   6500,
+   6500,
+   6250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-02-012",
+  "gross_ac": 4.52,
+  "frontage_ft": 963,
+  "envelope_ac": 3.86,
+  "fit_sf": 64750,
+  "fit_far": 0.329,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 5,
+  "buildings": 7,
+  "sizes": [
+   11000,
+   10500,
+   10500,
+   9500,
+   9250,
+   8500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005498-07-026",
+  "gross_ac": 6.08,
+  "frontage_ft": 1105,
+  "envelope_ac": 5.26,
+  "fit_sf": 82500,
+  "fit_far": 0.311,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 100,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   11750,
+   11500,
+   10500,
+   7000,
+   5750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005596-01-043",
+  "gross_ac": 4.56,
+  "frontage_ft": 377,
+  "envelope_ac": 4.05,
+  "fit_sf": 63250,
+  "fit_far": 0.319,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 10,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10750,
+   10500,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003500-03-009",
+  "gross_ac": 4.15,
+  "frontage_ft": 199,
+  "envelope_ac": 3.41,
+  "fit_sf": 60750,
+  "fit_far": 0.336,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   11500,
+   11500,
+   7000,
+   6750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004496-01-007",
+  "gross_ac": 5.07,
+  "frontage_ft": 457,
+  "envelope_ac": 4.34,
+  "fit_sf": 68750,
+  "fit_far": 0.311,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 30,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   5500,
+   5250,
+   5000,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000721-02-028",
+  "gross_ac": 3.9,
+  "frontage_ft": 457,
+  "envelope_ac": 3.06,
+  "fit_sf": 49000,
+  "fit_far": 0.288,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 75,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   12000,
+   9750,
+   9750,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000719-02-009",
+  "gross_ac": 3.07,
+  "frontage_ft": 125,
+  "envelope_ac": 2.44,
+  "fit_sf": 41750,
+  "fit_far": 0.312,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 0,
+  "buildings": 6,
+  "sizes": [
+   8750,
+   8500,
+   6750,
+   6500,
+   5750,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005300-02-175",
+  "gross_ac": 3.56,
+  "frontage_ft": 826,
+  "envelope_ac": 2.82,
+  "fit_sf": 47000,
+  "fit_far": 0.303,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 55,
+  "buildings": 4,
+  "sizes": [
+   11750,
+   11750,
+   11750,
+   11750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "006696-01-083",
+  "gross_ac": 2.64,
+  "frontage_ft": 682,
+  "envelope_ac": 2.05,
+  "fit_sf": 35500,
+  "fit_far": 0.309,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 20,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   11750,
+   11750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004200-03-331",
+  "gross_ac": 4.98,
+  "frontage_ft": 1151,
+  "envelope_ac": 3.09,
+  "fit_sf": 49000,
+  "fit_far": 0.226,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 60,
+  "buildings": 8,
+  "sizes": [
+   6750,
+   6750,
+   6250,
+   6250,
+   6000,
+   6000,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004308-01-055",
+  "gross_ac": 5.19,
+  "frontage_ft": 155,
+  "envelope_ac": 3.86,
+  "fit_sf": 40250,
+  "fit_far": 0.178,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 15,
+  "buildings": 6,
+  "sizes": [
+   8500,
+   8000,
+   7250,
+   6000,
+   5500,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-07-097",
+  "gross_ac": 2.97,
+  "frontage_ft": 164,
+  "envelope_ac": 2.55,
+  "fit_sf": 42000,
+  "fit_far": 0.325,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 70,
+  "buildings": 5,
+  "sizes": [
+   10500,
+   10000,
+   7250,
+   7250,
+   7000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-05-009",
+  "gross_ac": 3.78,
+  "frontage_ft": 293,
+  "envelope_ac": 2.88,
+  "fit_sf": 48000,
+  "fit_far": 0.291,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 40,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005596-02-033",
+  "gross_ac": 4.83,
+  "frontage_ft": 489,
+  "envelope_ac": 4.21,
+  "fit_sf": 68250,
+  "fit_far": 0.324,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 110,
+  "buildings": 7,
+  "sizes": [
+   11750,
+   11250,
+   10750,
+   10500,
+   9250,
+   9000,
+   5750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004496-02-030",
+  "gross_ac": 3.12,
+  "frontage_ft": 1005,
+  "envelope_ac": 2.18,
+  "fit_sf": 28000,
+  "fit_far": 0.206,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 60,
+  "buildings": 4,
+  "sizes": [
+   7500,
+   7250,
+   6750,
+   6500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003400-04-011",
+  "gross_ac": 3.85,
+  "frontage_ft": 222,
+  "envelope_ac": 1.87,
+  "fit_sf": 22500,
+  "fit_far": 0.134,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 85,
+  "buildings": 3,
+  "sizes": [
+   8750,
+   8500,
+   5250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004596-08-004",
+  "gross_ac": 6.13,
+  "frontage_ft": 367,
+  "envelope_ac": 4.78,
+  "fit_sf": 82750,
+  "fit_far": 0.31,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 155,
+  "buildings": 8,
+  "sizes": [
+   11500,
+   11250,
+   11000,
+   11000,
+   10500,
+   10000,
+   9000,
+   8500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005497-02-001",
+  "gross_ac": 2.97,
+  "frontage_ft": 698,
+  "envelope_ac": 2.34,
+  "fit_sf": 41500,
+  "fit_far": 0.321,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 10,
+  "buildings": 4,
+  "sizes": [
+   11000,
+   10750,
+   10000,
+   9750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003500-04-068",
+  "gross_ac": 5.19,
+  "frontage_ft": 482,
+  "envelope_ac": 4.44,
+  "fit_sf": 70500,
+  "fit_far": 0.312,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 5,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   5750,
+   5750,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-09-034",
+  "gross_ac": 3.87,
+  "frontage_ft": 276,
+  "envelope_ac": 2.94,
+  "fit_sf": 48000,
+  "fit_far": 0.285,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 80,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-03-208",
+  "gross_ac": 2.79,
+  "frontage_ft": 653,
+  "envelope_ac": 2.19,
+  "fit_sf": 36000,
+  "fit_far": 0.296,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 20,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003500-03-159",
+  "gross_ac": 2.71,
+  "frontage_ft": 240,
+  "envelope_ac": 2.19,
+  "fit_sf": 35500,
+  "fit_far": 0.301,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 15,
+  "buildings": 4,
+  "sizes": [
+   11000,
+   10750,
+   7000,
+   6750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005497-02-017",
+  "gross_ac": 2.9,
+  "frontage_ft": 714,
+  "envelope_ac": 2.42,
+  "fit_sf": 43500,
+  "fit_far": 0.344,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 10,
+  "buildings": 4,
+  "sizes": [
+   11500,
+   11250,
+   10500,
+   10250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003500-03-023",
+  "gross_ac": 4.81,
+  "frontage_ft": 101,
+  "envelope_ac": 2.76,
+  "fit_sf": 26250,
+  "fit_far": 0.125,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 115,
+  "buildings": 4,
+  "sizes": [
+   7250,
+   6750,
+   6500,
+   5750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005598-02-061",
+  "gross_ac": 2.62,
+  "frontage_ft": 642,
+  "envelope_ac": 1.68,
+  "fit_sf": 26250,
+  "fit_far": 0.23,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 105,
+  "buildings": 3,
+  "sizes": [
+   9750,
+   8500,
+   8000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003516-01-003",
+  "gross_ac": 2.58,
+  "frontage_ft": 672,
+  "envelope_ac": 2.14,
+  "fit_sf": 39750,
+  "fit_far": 0.353,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 5,
+  "buildings": 4,
+  "sizes": [
+   10750,
+   10500,
+   10500,
+   8000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "007600-03-241",
+  "gross_ac": 4.47,
+  "frontage_ft": 662,
+  "envelope_ac": 2.65,
+  "fit_sf": 46500,
+  "fit_far": 0.239,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 10,
+  "buildings": 6,
+  "sizes": [
+   8000,
+   8000,
+   7750,
+   7750,
+   7500,
+   7500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004497-04-020",
+  "gross_ac": 5.11,
+  "frontage_ft": 376,
+  "envelope_ac": 3.85,
+  "fit_sf": 64500,
+  "fit_far": 0.29,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 25,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   5750,
+   5500,
+   5250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003400-04-032",
+  "gross_ac": 3.06,
+  "frontage_ft": 0,
+  "envelope_ac": 1.82,
+  "fit_sf": 26750,
+  "fit_far": 0.2,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 100,
+  "buildings": 3,
+  "sizes": [
+   10500,
+   10250,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-03-076",
+  "gross_ac": 3.7,
+  "frontage_ft": 973,
+  "envelope_ac": 3.08,
+  "fit_sf": 50000,
+  "fit_far": 0.31,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 50,
+  "buildings": 5,
+  "sizes": [
+   11750,
+   11750,
+   11750,
+   9250,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-03-195",
+  "gross_ac": 5.03,
+  "frontage_ft": 550,
+  "envelope_ac": 4.18,
+  "fit_sf": 70250,
+  "fit_far": 0.321,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 125,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   11500,
+   11250,
+   9500,
+   8750,
+   5250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005498-07-037",
+  "gross_ac": 2.91,
+  "frontage_ft": 490,
+  "envelope_ac": 1.82,
+  "fit_sf": 26750,
+  "fit_far": 0.211,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 115,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   9250,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "006200-06-017",
+  "gross_ac": 4.79,
+  "frontage_ft": 904,
+  "envelope_ac": 3.82,
+  "fit_sf": 63500,
+  "fit_far": 0.304,
+  "note": "Town of Gilbert: code not read; 25/15 assumed",
+  "angle": 85,
+  "buildings": 6,
+  "sizes": [
+   11750,
+   11750,
+   11500,
+   11500,
+   10000,
+   7000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004200-07-032",
+  "gross_ac": 7.04,
+  "frontage_ft": 1749,
+  "envelope_ac": 5.8,
+  "fit_sf": 95250,
+  "fit_far": 0.311,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 90,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   12000,
+   12000,
+   12000,
+   11250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005597-04-008",
+  "gross_ac": 3.44,
+  "frontage_ft": 1156,
+  "envelope_ac": 2.47,
+  "fit_sf": 43000,
+  "fit_far": 0.287,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 80,
+  "buildings": 5,
+  "sizes": [
+   8750,
+   8750,
+   8750,
+   8500,
+   8250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003400-01-072",
+  "gross_ac": 3.74,
+  "frontage_ft": 200,
+  "envelope_ac": 2.35,
+  "fit_sf": 38500,
+  "fit_far": 0.236,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 170,
+  "buildings": 6,
+  "sizes": [
+   6500,
+   6500,
+   6500,
+   6500,
+   6250,
+   6250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-05-049",
+  "gross_ac": 6.36,
+  "frontage_ft": 363,
+  "envelope_ac": 5.75,
+  "fit_sf": 95000,
+  "fit_far": 0.343,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 135,
+  "buildings": 9,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   10000,
+   10000,
+   9500,
+   9500,
+   8000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-09-041",
+  "gross_ac": 4.62,
+  "frontage_ft": 292,
+  "envelope_ac": 3.74,
+  "fit_sf": 68000,
+  "fit_far": 0.338,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 80,
+  "buildings": 6,
+  "sizes": [
+   11500,
+   11500,
+   11500,
+   11500,
+   11500,
+   10500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-01-020",
+  "gross_ac": 4.95,
+  "frontage_ft": 797,
+  "envelope_ac": 4.05,
+  "fit_sf": 74500,
+  "fit_far": 0.345,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 20,
+  "buildings": 8,
+  "sizes": [
+   10000,
+   9750,
+   9500,
+   9500,
+   9250,
+   9000,
+   8750,
+   8750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "008819-02-010",
+  "gross_ac": 3.14,
+  "frontage_ft": 136,
+  "envelope_ac": 2.71,
+  "fit_sf": 43500,
+  "fit_far": 0.318,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 165,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   12000,
+   7250,
+   7250,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-04-046",
+  "gross_ac": 6.05,
+  "frontage_ft": 190,
+  "envelope_ac": 5.02,
+  "fit_sf": 83000,
+  "fit_far": 0.315,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 40,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   11250,
+   10750,
+   10500,
+   7250,
+   7250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000600-01-184",
+  "gross_ac": 2.99,
+  "frontage_ft": 405,
+  "envelope_ac": 2.11,
+  "fit_sf": 38250,
+  "fit_far": 0.293,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 80,
+  "buildings": 4,
+  "sizes": [
+   10000,
+   10000,
+   9750,
+   8500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004496-01-023",
+  "gross_ac": 6.7,
+  "frontage_ft": 610,
+  "envelope_ac": 5.71,
+  "fit_sf": 104500,
+  "fit_far": 0.358,
+  "note": "Town of Lexington: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 10,
+  "sizes": [
+   12000,
+   11750,
+   11500,
+   11500,
+   11500,
+   10750,
+   10750,
+   10000,
+   9250,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-09-036",
+  "gross_ac": 5.9,
+  "frontage_ft": 711,
+  "envelope_ac": 5.22,
+  "fit_sf": 89250,
+  "fit_far": 0.347,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 10,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   12000,
+   10500,
+   9750,
+   9000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-05-012",
+  "gross_ac": 6.88,
+  "frontage_ft": 1065,
+  "envelope_ac": 6.13,
+  "fit_sf": 98250,
+  "fit_far": 0.328,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 115,
+  "buildings": 10,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   11000,
+   11000,
+   10750,
+   6750,
+   5500,
+   5250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-01-023",
+  "gross_ac": 5.21,
+  "frontage_ft": 307,
+  "envelope_ac": 4.44,
+  "fit_sf": 82250,
+  "fit_far": 0.363,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 45,
+  "buildings": 7,
+  "sizes": [
+   11750,
+   11750,
+   11750,
+   11750,
+   11750,
+   11750,
+   11750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-11-049",
+  "gross_ac": 5.27,
+  "frontage_ft": 0,
+  "envelope_ac": 1.97,
+  "fit_sf": 24250,
+  "fit_far": 0.106,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 5,
+  "buildings": 4,
+  "sizes": [
+   7500,
+   6500,
+   5250,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-03-025",
+  "gross_ac": 5.17,
+  "frontage_ft": 0,
+  "envelope_ac": 4.72,
+  "fit_sf": 74750,
+  "fit_far": 0.332,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 105,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10750,
+   10250,
+   9750,
+   8000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004238-01-122",
+  "gross_ac": 3.14,
+  "frontage_ft": 8,
+  "envelope_ac": 1.27,
+  "fit_sf": 6500,
+  "fit_far": 0.048,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 0,
+  "buildings": 1,
+  "sizes": [
+   6500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003698-01-017",
+  "gross_ac": 3.93,
+  "frontage_ft": 1774,
+  "envelope_ac": 2.74,
+  "fit_sf": 32250,
+  "fit_far": 0.188,
+  "note": "City of West Columbia: code not read; 25/15 assumed",
+  "angle": 170,
+  "buildings": 4,
+  "sizes": [
+   10500,
+   8250,
+   7750,
+   5750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-04-095",
+  "gross_ac": 4.3,
+  "frontage_ft": 0,
+  "envelope_ac": 3.86,
+  "fit_sf": 71750,
+  "fit_far": 0.383,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 135,
+  "buildings": 7,
+  "sizes": [
+   10250,
+   10250,
+   10250,
+   10250,
+   10250,
+   10250,
+   10250
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000700-11-051",
+  "gross_ac": 7.22,
+  "frontage_ft": 0,
+  "envelope_ac": 3.99,
+  "fit_sf": 58500,
+  "fit_far": 0.186,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 35,
+  "buildings": 6,
+  "sizes": [
+   11750,
+   11250,
+   11000,
+   9750,
+   8750,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000600-01-011",
+  "gross_ac": 3.07,
+  "frontage_ft": 203,
+  "envelope_ac": 1.2,
+  "fit_sf": 12250,
+  "fit_far": 0.091,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 40,
+  "buildings": 2,
+  "sizes": [
+   6250,
+   6000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "005300-04-001",
+  "gross_ac": 4.31,
+  "frontage_ft": 453,
+  "envelope_ac": 1.9,
+  "fit_sf": 27500,
+  "fit_far": 0.147,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 105,
+  "buildings": 3,
+  "sizes": [
+   9250,
+   9250,
+   9000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004498-03-091",
+  "gross_ac": 4.6,
+  "frontage_ft": 376,
+  "envelope_ac": 4.12,
+  "fit_sf": 76500,
+  "fit_far": 0.382,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 170,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   7750,
+   7500,
+   6750,
+   6500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "003400-04-008",
+  "gross_ac": 2.81,
+  "frontage_ft": 0,
+  "envelope_ac": 2.0,
+  "fit_sf": 28000,
+  "fit_far": 0.229,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 80,
+  "buildings": 3,
+  "sizes": [
+   11500,
+   11000,
+   5500
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "002798-02-027",
+  "gross_ac": 4.08,
+  "frontage_ft": 92,
+  "envelope_ac": 2.63,
+  "fit_sf": 40500,
+  "fit_far": 0.228,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 60,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   11500,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000300-01-038",
+  "gross_ac": 3.24,
+  "frontage_ft": 236,
+  "envelope_ac": 2.75,
+  "fit_sf": 43000,
+  "fit_far": 0.304,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 0,
+  "buildings": 7,
+  "sizes": [
+   7000,
+   6750,
+   6500,
+   6250,
+   5750,
+   5750,
+   5000
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "000719-02-027",
+  "gross_ac": 3.26,
+  "frontage_ft": 42,
+  "envelope_ac": 2.58,
+  "fit_sf": 43000,
+  "fit_far": 0.303,
+  "note": "Town of Chapin: code not read; 25/15 assumed",
+  "angle": 0,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   10250,
+   8750
+  ]
+ },
+ {
+  "county": "lexington",
+  "parcel": "004200-03-109",
+  "gross_ac": 5.29,
+  "frontage_ft": 423,
+  "envelope_ac": 4.64,
+  "fit_sf": 79750,
+  "fit_far": 0.346,
+  "note": "County: no buffer next to intensive districts; 75 ft next to houses/Restrictive districts",
+  "angle": 90,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   10500,
+   9750,
+   9750,
+   9500,
+   8500,
+   7750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010101300",
+  "gross_ac": 3.36,
+  "frontage_ft": 240,
+  "envelope_ac": 2.33,
+  "fit_sf": 39750,
+  "fit_far": 0.272,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 65,
+  "buildings": 5,
+  "sizes": [
+   8500,
+   8000,
+   8000,
+   7750,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010200106",
+  "gross_ac": 3.57,
+  "frontage_ft": 897,
+  "envelope_ac": 2.26,
+  "fit_sf": 38750,
+  "fit_far": 0.249,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 90,
+  "buildings": 4,
+  "sizes": [
+   10000,
+   10000,
+   9500,
+   9250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010200108",
+  "gross_ac": 3.74,
+  "frontage_ft": 1392,
+  "envelope_ac": 2.11,
+  "fit_sf": 33750,
+  "fit_far": 0.207,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 100,
+  "buildings": 5,
+  "sizes": [
+   7000,
+   6750,
+   6750,
+   6750,
+   6500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0485000101305",
+  "gross_ac": 2.34,
+  "frontage_ft": 1428,
+  "envelope_ac": 1.49,
+  "fit_sf": 12000,
+  "fit_far": 0.118,
+  "note": "City of Travelers Rest C-2: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 1,
+  "sizes": [
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "B012000100110",
+  "gross_ac": 3.78,
+  "frontage_ft": 336,
+  "envelope_ac": 1.42,
+  "fit_sf": 12000,
+  "fit_far": 0.073,
+  "note": "County S-1: 45/25",
+  "angle": 35,
+  "buildings": 1,
+  "sizes": [
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530040100420",
+  "gross_ac": 2.76,
+  "frontage_ft": 62,
+  "envelope_ac": 1.54,
+  "fit_sf": 20500,
+  "fit_far": 0.17,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 165,
+  "buildings": 2,
+  "sizes": [
+   10500,
+   10000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0485000100400",
+  "gross_ac": 3.19,
+  "frontage_ft": 887,
+  "envelope_ac": 2.46,
+  "fit_sf": 41000,
+  "fit_far": 0.295,
+  "note": "City of Travelers Rest C-2: code not read; 25/15 assumed",
+  "angle": 150,
+  "buildings": 4,
+  "sizes": [
+   11500,
+   10000,
+   10000,
+   9500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG06010101301",
+  "gross_ac": 3.03,
+  "frontage_ft": 414,
+  "envelope_ac": 2.08,
+  "fit_sf": 31000,
+  "fit_far": 0.235,
+  "note": "County S-1: 45/25",
+  "angle": 0,
+  "buildings": 4,
+  "sizes": [
+   10250,
+   9750,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530050101601",
+  "gross_ac": 4.91,
+  "frontage_ft": 2114,
+  "envelope_ac": 2.41,
+  "fit_sf": 23000,
+  "fit_far": 0.108,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 120,
+  "buildings": 4,
+  "sizes": [
+   6500,
+   6250,
+   5250,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0338000100101",
+  "gross_ac": 3.22,
+  "frontage_ft": 365,
+  "envelope_ac": 2.25,
+  "fit_sf": 35750,
+  "fit_far": 0.255,
+  "note": "County S-1: 45/25",
+  "angle": 20,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   11750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0487000101307",
+  "gross_ac": 4.4,
+  "frontage_ft": 160,
+  "envelope_ac": 3.43,
+  "fit_sf": 43500,
+  "fit_far": 0.227,
+  "note": "City of Travelers Rest I-1: code not read; 25/15 assumed",
+  "angle": 160,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010200200",
+  "gross_ac": 5.59,
+  "frontage_ft": 1106,
+  "envelope_ac": 3.89,
+  "fit_sf": 61500,
+  "fit_far": 0.253,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 75,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   7750,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG01050100300",
+  "gross_ac": 3.73,
+  "frontage_ft": 843,
+  "envelope_ac": 2.32,
+  "fit_sf": 35250,
+  "fit_far": 0.217,
+  "note": "County S-1: 45/25",
+  "angle": 35,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   11250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG03000601200",
+  "gross_ac": 2.97,
+  "frontage_ft": 762,
+  "envelope_ac": 1.75,
+  "fit_sf": 25750,
+  "fit_far": 0.199,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 0,
+  "buildings": 3,
+  "sizes": [
+   10000,
+   10000,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG01050100902",
+  "gross_ac": 3.63,
+  "frontage_ft": 308,
+  "envelope_ac": 2.63,
+  "fit_sf": 45000,
+  "fit_far": 0.285,
+  "note": "County S-1: 45/25",
+  "angle": 30,
+  "buildings": 4,
+  "sizes": [
+   11250,
+   11250,
+   11250,
+   11250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0562010100200",
+  "gross_ac": 3.51,
+  "frontage_ft": 284,
+  "envelope_ac": 2.45,
+  "fit_sf": 41500,
+  "fit_far": 0.271,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 95,
+  "buildings": 5,
+  "sizes": [
+   8500,
+   8250,
+   8250,
+   8250,
+   8250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0503020103500",
+  "gross_ac": 2.82,
+  "frontage_ft": 0,
+  "envelope_ac": 2.32,
+  "fit_sf": 39000,
+  "fit_far": 0.317,
+  "note": "City of Travelers Rest C-2: code not read; 25/15 assumed",
+  "angle": 70,
+  "buildings": 5,
+  "sizes": [
+   8500,
+   8000,
+   7750,
+   7500,
+   7250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010200114",
+  "gross_ac": 6.65,
+  "frontage_ft": 1264,
+  "envelope_ac": 4.73,
+  "fit_sf": 75500,
+  "fit_far": 0.261,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 5,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   10500,
+   10250,
+   6750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10010300109",
+  "gross_ac": 5.45,
+  "frontage_ft": 945,
+  "envelope_ac": 3.91,
+  "fit_sf": 53000,
+  "fit_far": 0.223,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 155,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M004020101101",
+  "gross_ac": 2.8,
+  "frontage_ft": 261,
+  "envelope_ac": 2.27,
+  "fit_sf": 40000,
+  "fit_far": 0.327,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 40,
+  "buildings": 4,
+  "sizes": [
+   10500,
+   10250,
+   9750,
+   9500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0319000101100",
+  "gross_ac": 2.99,
+  "frontage_ft": 422,
+  "envelope_ac": 2.28,
+  "fit_sf": 41250,
+  "fit_far": 0.317,
+  "note": "Simpsonville: 20/20",
+  "angle": 110,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   8750,
+   8500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M005010200100",
+  "gross_ac": 2.69,
+  "frontage_ft": 944,
+  "envelope_ac": 2.03,
+  "fit_sf": 31500,
+  "fit_far": 0.268,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 150,
+  "buildings": 4,
+  "sizes": [
+   10250,
+   7750,
+   7750,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0302000302200",
+  "gross_ac": 3.87,
+  "frontage_ft": 1380,
+  "envelope_ac": 2.23,
+  "fit_sf": 36750,
+  "fit_far": 0.218,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 40,
+  "buildings": 5,
+  "sizes": [
+   8000,
+   7750,
+   7250,
+   7000,
+   6750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0334000100404",
+  "gross_ac": 3.79,
+  "frontage_ft": 773,
+  "envelope_ac": 3.07,
+  "fit_sf": 48000,
+  "fit_far": 0.291,
+  "note": "City of Fountain Inn I-1: code not read; 25/15 assumed",
+  "angle": 0,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0252000100800",
+  "gross_ac": 3.7,
+  "frontage_ft": 147,
+  "envelope_ac": 2.68,
+  "fit_sf": 38000,
+  "fit_far": 0.236,
+  "note": "County S-1: 45/25",
+  "angle": 75,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   7500,
+   6500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0338000100400",
+  "gross_ac": 6.21,
+  "frontage_ft": 222,
+  "envelope_ac": 4.7,
+  "fit_sf": 80250,
+  "fit_far": 0.297,
+  "note": "County S-1: 45/25",
+  "angle": 155,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   11750,
+   7250,
+   7000,
+   6250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0485000101304",
+  "gross_ac": 4.12,
+  "frontage_ft": 5167,
+  "envelope_ac": 1.76,
+  "fit_sf": 17750,
+  "fit_far": 0.099,
+  "note": "City of Travelers Rest C-2: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 2,
+  "sizes": [
+   12000,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0562010102818",
+  "gross_ac": 3.99,
+  "frontage_ft": 415,
+  "envelope_ac": 3.31,
+  "fit_sf": 59250,
+  "fit_far": 0.341,
+  "note": "City of Fountain Inn C-2: code not read; 25/15 assumed",
+  "angle": 85,
+  "buildings": 6,
+  "sizes": [
+   11000,
+   11000,
+   10750,
+   10500,
+   10000,
+   6000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M004010100901",
+  "gross_ac": 2.85,
+  "frontage_ft": 238,
+  "envelope_ac": 2.21,
+  "fit_sf": 34250,
+  "fit_far": 0.275,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 20,
+  "buildings": 6,
+  "sizes": [
+   6250,
+   6250,
+   5750,
+   5750,
+   5250,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0529020102502",
+  "gross_ac": 5.16,
+  "frontage_ft": 653,
+  "envelope_ac": 3.58,
+  "fit_sf": 58250,
+  "fit_far": 0.259,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 60,
+  "buildings": 7,
+  "sizes": [
+   10250,
+   8500,
+   8250,
+   8250,
+   8000,
+   7750,
+   7250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "T030000500114",
+  "gross_ac": 3.75,
+  "frontage_ft": 762,
+  "envelope_ac": 2.5,
+  "fit_sf": 38000,
+  "fit_far": 0.233,
+  "note": "County S-1: 45/25",
+  "angle": 5,
+  "buildings": 4,
+  "sizes": [
+   10500,
+   10250,
+   9750,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0292000101402",
+  "gross_ac": 4.42,
+  "frontage_ft": 0,
+  "envelope_ac": 3.46,
+  "fit_sf": 48000,
+  "fit_far": 0.249,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 25,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0484000100804",
+  "gross_ac": 5.97,
+  "frontage_ft": 380,
+  "envelope_ac": 5.12,
+  "fit_sf": 75000,
+  "fit_far": 0.288,
+  "note": "City of Travelers Rest I-1: code not read; 25/15 assumed",
+  "angle": 175,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   10750,
+   9000,
+   7250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG01050100201",
+  "gross_ac": 5.76,
+  "frontage_ft": 693,
+  "envelope_ac": 4.18,
+  "fit_sf": 76500,
+  "fit_far": 0.305,
+  "note": "County S-1: 45/25",
+  "angle": 120,
+  "buildings": 8,
+  "sizes": [
+   11000,
+   11000,
+   11000,
+   10500,
+   8250,
+   8250,
+   8250,
+   8250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG06010101605",
+  "gross_ac": 2.88,
+  "frontage_ft": 13,
+  "envelope_ac": 2.0,
+  "fit_sf": 32250,
+  "fit_far": 0.257,
+  "note": "County S-1: 45/25",
+  "angle": 0,
+  "buildings": 3,
+  "sizes": [
+   11000,
+   10750,
+   10500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG10060100210",
+  "gross_ac": 3.97,
+  "frontage_ft": 9,
+  "envelope_ac": 2.89,
+  "fit_sf": 42750,
+  "fit_far": 0.247,
+  "note": "County S-1: 45/25",
+  "angle": 120,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   6750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG11000300305",
+  "gross_ac": 2.78,
+  "frontage_ft": 703,
+  "envelope_ac": 1.6,
+  "fit_sf": 21500,
+  "fit_far": 0.177,
+  "note": "County S-1: 45/25",
+  "angle": 135,
+  "buildings": 2,
+  "sizes": [
+   12000,
+   9500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0252000102806",
+  "gross_ac": 4.61,
+  "frontage_ft": 1273,
+  "envelope_ac": 3.07,
+  "fit_sf": 48000,
+  "fit_far": 0.239,
+  "note": "County S-1: 45/25",
+  "angle": 135,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530050102908",
+  "gross_ac": 7.32,
+  "frontage_ft": 350,
+  "envelope_ac": 5.33,
+  "fit_sf": 89750,
+  "fit_far": 0.282,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 60,
+  "buildings": 9,
+  "sizes": [
+   12000,
+   12000,
+   11000,
+   10500,
+   10500,
+   10000,
+   9250,
+   7250,
+   7250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0252000101009",
+  "gross_ac": 7.31,
+  "frontage_ft": 380,
+  "envelope_ac": 5.58,
+  "fit_sf": 94750,
+  "fit_far": 0.298,
+  "note": "County S-1: 45/25",
+  "angle": 30,
+  "buildings": 10,
+  "sizes": [
+   12000,
+   12000,
+   11500,
+   11250,
+   9750,
+   9000,
+   7750,
+   7750,
+   7750,
+   6000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0362000100100",
+  "gross_ac": 3.91,
+  "frontage_ft": 887,
+  "envelope_ac": 3.17,
+  "fit_sf": 48000,
+  "fit_far": 0.282,
+  "note": "City of Fountain Inn I-1: code not read; 25/15 assumed",
+  "angle": 45,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0337000100800",
+  "gross_ac": 3.16,
+  "frontage_ft": 912,
+  "envelope_ac": 2.39,
+  "fit_sf": 41500,
+  "fit_far": 0.302,
+  "note": "City of Fountain Inn C-2: code not read; 25/15 assumed",
+  "angle": 95,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   9000,
+   8500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG05000100900",
+  "gross_ac": 2.72,
+  "frontage_ft": 964,
+  "envelope_ac": 1.55,
+  "fit_sf": 24000,
+  "fit_far": 0.203,
+  "note": "County S-1: 45/25",
+  "angle": 85,
+  "buildings": 2,
+  "sizes": [
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG11000200205",
+  "gross_ac": 5.03,
+  "frontage_ft": 2668,
+  "envelope_ac": 2.77,
+  "fit_sf": 42000,
+  "fit_far": 0.192,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 60,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   11250,
+   11250,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0336000100201",
+  "gross_ac": 4.34,
+  "frontage_ft": 1041,
+  "envelope_ac": 2.77,
+  "fit_sf": 46500,
+  "fit_far": 0.246,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 120,
+  "buildings": 6,
+  "sizes": [
+   8000,
+   8000,
+   7750,
+   7750,
+   7500,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0253000100508",
+  "gross_ac": 5.94,
+  "frontage_ft": 424,
+  "envelope_ac": 4.32,
+  "fit_sf": 63750,
+  "fit_far": 0.247,
+  "note": "County S-1: 45/25",
+  "angle": 70,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   8000,
+   7750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0505050101008",
+  "gross_ac": 2.81,
+  "frontage_ft": 59,
+  "envelope_ac": 1.96,
+  "fit_sf": 26500,
+  "fit_far": 0.216,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 90,
+  "buildings": 3,
+  "sizes": [
+   10500,
+   10500,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0574020101003",
+  "gross_ac": 4.19,
+  "frontage_ft": 235,
+  "envelope_ac": 3.05,
+  "fit_sf": 52500,
+  "fit_far": 0.288,
+  "note": "County S-1: 45/25",
+  "angle": 70,
+  "buildings": 6,
+  "sizes": [
+   8750,
+   8750,
+   8750,
+   8750,
+   8750,
+   8750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0323010100306",
+  "gross_ac": 3.82,
+  "frontage_ft": 250,
+  "envelope_ac": 3.07,
+  "fit_sf": 48000,
+  "fit_far": 0.289,
+  "note": "Simpsonville: 20/20",
+  "angle": 100,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0323010100309",
+  "gross_ac": 2.93,
+  "frontage_ft": 216,
+  "envelope_ac": 2.22,
+  "fit_sf": 40750,
+  "fit_far": 0.319,
+  "note": "Simpsonville: 20/20",
+  "angle": 150,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   8750,
+   8000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0562010101504",
+  "gross_ac": 4.29,
+  "frontage_ft": 484,
+  "envelope_ac": 3.59,
+  "fit_sf": 51000,
+  "fit_far": 0.273,
+  "note": "City of Fountain Inn C-2: code not read; 25/15 assumed",
+  "angle": 170,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10000,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0252000102800",
+  "gross_ac": 5.59,
+  "frontage_ft": 125,
+  "envelope_ac": 4.42,
+  "fit_sf": 70000,
+  "fit_far": 0.288,
+  "note": "County S-1: 45/25",
+  "angle": 170,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10750,
+   8750,
+   8250,
+   6250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0334000100101",
+  "gross_ac": 3.93,
+  "frontage_ft": 467,
+  "envelope_ac": 2.81,
+  "fit_sf": 48000,
+  "fit_far": 0.28,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 40,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0475000101000",
+  "gross_ac": 4.01,
+  "frontage_ft": 631,
+  "envelope_ac": 2.65,
+  "fit_sf": 36000,
+  "fit_far": 0.206,
+  "note": "County S-1: 45/25",
+  "angle": 110,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   6750,
+   5250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0528030101603",
+  "gross_ac": 3.6,
+  "frontage_ft": 31,
+  "envelope_ac": 2.53,
+  "fit_sf": 39000,
+  "fit_far": 0.249,
+  "note": "County S-1: 45/25",
+  "angle": 80,
+  "buildings": 4,
+  "sizes": [
+   10500,
+   10000,
+   10000,
+   8500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0336000100102",
+  "gross_ac": 4.28,
+  "frontage_ft": 745,
+  "envelope_ac": 2.83,
+  "fit_sf": 42500,
+  "fit_far": 0.228,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 55,
+  "buildings": 4,
+  "sizes": [
+   11750,
+   11250,
+   10750,
+   8750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0297000100115",
+  "gross_ac": 4.05,
+  "frontage_ft": 304,
+  "envelope_ac": 2.95,
+  "fit_sf": 47000,
+  "fit_far": 0.267,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 55,
+  "buildings": 4,
+  "sizes": [
+   11750,
+   11750,
+   11750,
+   11750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG01050101100",
+  "gross_ac": 4.35,
+  "frontage_ft": 1547,
+  "envelope_ac": 2.31,
+  "fit_sf": 37000,
+  "fit_far": 0.195,
+  "note": "County S-1: 45/25",
+  "angle": 30,
+  "buildings": 4,
+  "sizes": [
+   9250,
+   9250,
+   9250,
+   9250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0305000100514",
+  "gross_ac": 3.1,
+  "frontage_ft": 355,
+  "envelope_ac": 1.93,
+  "fit_sf": 27250,
+  "fit_far": 0.202,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 150,
+  "buildings": 5,
+  "sizes": [
+   5750,
+   5500,
+   5500,
+   5250,
+   5250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "G024000900202",
+  "gross_ac": 4.09,
+  "frontage_ft": 1231,
+  "envelope_ac": 2.53,
+  "fit_sf": 38250,
+  "fit_far": 0.215,
+  "note": "Greer: 50/25",
+  "angle": 55,
+  "buildings": 4,
+  "sizes": [
+   10000,
+   9750,
+   9500,
+   9000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "P015040100905",
+  "gross_ac": 3.2,
+  "frontage_ft": 189,
+  "envelope_ac": 2.17,
+  "fit_sf": 33750,
+  "fit_far": 0.242,
+  "note": "County S-1: 45/25",
+  "angle": 140,
+  "buildings": 6,
+  "sizes": [
+   6000,
+   5750,
+   5750,
+   5750,
+   5250,
+   5250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0297000100104",
+  "gross_ac": 3.9,
+  "frontage_ft": 482,
+  "envelope_ac": 2.65,
+  "fit_sf": 46250,
+  "fit_far": 0.272,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 5,
+  "buildings": 6,
+  "sizes": [
+   7750,
+   7750,
+   7750,
+   7750,
+   7750,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0297000100126",
+  "gross_ac": 3.0,
+  "frontage_ft": 921,
+  "envelope_ac": 1.57,
+  "fit_sf": 21750,
+  "fit_far": 0.167,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 65,
+  "buildings": 2,
+  "sizes": [
+   12000,
+   9750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0424000301600",
+  "gross_ac": 5.04,
+  "frontage_ft": 256,
+  "envelope_ac": 3.54,
+  "fit_sf": 63750,
+  "fit_far": 0.291,
+  "note": "County S-1: 45/25",
+  "angle": 90,
+  "buildings": 10,
+  "sizes": [
+   7250,
+   7000,
+   6750,
+   6750,
+   6500,
+   6250,
+   6000,
+   6000,
+   5750,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0319000100102",
+  "gross_ac": 4.96,
+  "frontage_ft": 1198,
+  "envelope_ac": 4.12,
+  "fit_sf": 68500,
+  "fit_far": 0.317,
+  "note": "Simpsonville: 20/20",
+  "angle": 115,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   11500,
+   9000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG02040200100",
+  "gross_ac": 3.19,
+  "frontage_ft": 255,
+  "envelope_ac": 2.24,
+  "fit_sf": 35000,
+  "fit_far": 0.252,
+  "note": "County S-1: 45/25",
+  "angle": 155,
+  "buildings": 4,
+  "sizes": [
+   9250,
+   9000,
+   8500,
+   8250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "G006000301401",
+  "gross_ac": 6.06,
+  "frontage_ft": 1013,
+  "envelope_ac": 4.41,
+  "fit_sf": 70000,
+  "fit_far": 0.265,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 120,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10250,
+   6750,
+   6500,
+   5250,
+   5250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M009020100505",
+  "gross_ac": 3.15,
+  "frontage_ft": 267,
+  "envelope_ac": 2.55,
+  "fit_sf": 42750,
+  "fit_far": 0.311,
+  "note": "City of Mauldin I-1: code not read; 25/15 assumed",
+  "angle": 155,
+  "buildings": 5,
+  "sizes": [
+   9500,
+   9500,
+   9250,
+   9000,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0349000100200",
+  "gross_ac": 2.84,
+  "frontage_ft": 348,
+  "envelope_ac": 2.23,
+  "fit_sf": 33750,
+  "fit_far": 0.273,
+  "note": "City of Fountain Inn S-1: code not read; 25/15 assumed",
+  "angle": 70,
+  "buildings": 4,
+  "sizes": [
+   11500,
+   10750,
+   6500,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "T015000104302",
+  "gross_ac": 3.22,
+  "frontage_ft": 461,
+  "envelope_ac": 1.9,
+  "fit_sf": 26750,
+  "fit_far": 0.191,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 105,
+  "buildings": 4,
+  "sizes": [
+   7000,
+   7000,
+   6750,
+   6000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0140000300300",
+  "gross_ac": 3.63,
+  "frontage_ft": 767,
+  "envelope_ac": 2.39,
+  "fit_sf": 36000,
+  "fit_far": 0.228,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 35,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M012010100603",
+  "gross_ac": 3.65,
+  "frontage_ft": 406,
+  "envelope_ac": 2.32,
+  "fit_sf": 29500,
+  "fit_far": 0.186,
+  "note": "County S-1: 45/25",
+  "angle": 135,
+  "buildings": 4,
+  "sizes": [
+   8750,
+   8250,
+   6250,
+   6250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "T010010201500",
+  "gross_ac": 3.44,
+  "frontage_ft": 387,
+  "envelope_ac": 2.4,
+  "fit_sf": 36000,
+  "fit_far": 0.24,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 115,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0383000100500",
+  "gross_ac": 4.11,
+  "frontage_ft": 382,
+  "envelope_ac": 2.89,
+  "fit_sf": 47000,
+  "fit_far": 0.262,
+  "note": "County S-1: 45/25",
+  "angle": 120,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   11000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0323000100125",
+  "gross_ac": 4.02,
+  "frontage_ft": 1287,
+  "envelope_ac": 2.9,
+  "fit_sf": 40000,
+  "fit_far": 0.228,
+  "note": "Simpsonville: 20/20",
+  "angle": 35,
+  "buildings": 7,
+  "sizes": [
+   6250,
+   6250,
+   6000,
+   6000,
+   5500,
+   5000,
+   5000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0330000100400",
+  "gross_ac": 2.88,
+  "frontage_ft": 379,
+  "envelope_ac": 2.25,
+  "fit_sf": 36000,
+  "fit_far": 0.287,
+  "note": "Simpsonville: 20/20",
+  "angle": 10,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M004030116400",
+  "gross_ac": 5.82,
+  "frontage_ft": 1477,
+  "envelope_ac": 4.73,
+  "fit_sf": 85500,
+  "fit_far": 0.337,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 65,
+  "buildings": 8,
+  "sizes": [
+   11500,
+   11500,
+   11250,
+   11250,
+   11250,
+   11250,
+   11250,
+   6250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0335000100606",
+  "gross_ac": 5.02,
+  "frontage_ft": 551,
+  "envelope_ac": 3.68,
+  "fit_sf": 60000,
+  "fit_far": 0.274,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 110,
+  "buildings": 5,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0608040100303",
+  "gross_ac": 2.71,
+  "frontage_ft": 285,
+  "envelope_ac": 1.6,
+  "fit_sf": 20250,
+  "fit_far": 0.171,
+  "note": "County S-1: 45/25",
+  "angle": 175,
+  "buildings": 2,
+  "sizes": [
+   12000,
+   8250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0530050102900",
+  "gross_ac": 6.67,
+  "frontage_ft": 127,
+  "envelope_ac": 5.29,
+  "fit_sf": 86500,
+  "fit_far": 0.298,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 155,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   12000,
+   11250,
+   8250,
+   7000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0293000100600",
+  "gross_ac": 5.09,
+  "frontage_ft": 1110,
+  "envelope_ac": 3.36,
+  "fit_sf": 52000,
+  "fit_far": 0.235,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 125,
+  "buildings": 7,
+  "sizes": [
+   8250,
+   8250,
+   8250,
+   8250,
+   6750,
+   6250,
+   6000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0484000100806",
+  "gross_ac": 6.59,
+  "frontage_ft": 1390,
+  "envelope_ac": 5.43,
+  "fit_sf": 82500,
+  "fit_far": 0.287,
+  "note": "City of Travelers Rest I-1: code not read; 25/15 assumed",
+  "angle": 125,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   11250,
+   10750,
+   9250,
+   8000,
+   7250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0292000100701",
+  "gross_ac": 3.93,
+  "frontage_ft": 963,
+  "envelope_ac": 3.01,
+  "fit_sf": 46750,
+  "fit_far": 0.273,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 145,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   11500,
+   6250,
+   6000,
+   5500,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0323010100305",
+  "gross_ac": 3.48,
+  "frontage_ft": 433,
+  "envelope_ac": 2.73,
+  "fit_sf": 43250,
+  "fit_far": 0.285,
+  "note": "Simpsonville: 20/20",
+  "angle": 75,
+  "buildings": 4,
+  "sizes": [
+   11750,
+   11750,
+   10250,
+   9500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0305000100400",
+  "gross_ac": 5.93,
+  "frontage_ft": 666,
+  "envelope_ac": 4.45,
+  "fit_sf": 72500,
+  "fit_far": 0.28,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 160,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10000,
+   9000,
+   8750,
+   8750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0350000100103",
+  "gross_ac": 5.49,
+  "frontage_ft": 1474,
+  "envelope_ac": 4.08,
+  "fit_sf": 63000,
+  "fit_far": 0.264,
+  "note": "City of Fountain Inn C-2: code not read; 25/15 assumed",
+  "angle": 80,
+  "buildings": 6,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   7500,
+   7500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0470000100303",
+  "gross_ac": 3.1,
+  "frontage_ft": 327,
+  "envelope_ac": 2.2,
+  "fit_sf": 36000,
+  "fit_far": 0.266,
+  "note": "City of Travelers Rest S-1: code not read; 25/15 assumed",
+  "angle": 170,
+  "buildings": 3,
+  "sizes": [
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0152001900100",
+  "gross_ac": 4.34,
+  "frontage_ft": 757,
+  "envelope_ac": 3.08,
+  "fit_sf": 48000,
+  "fit_far": 0.254,
+  "note": "County S-1: 45/25",
+  "angle": 35,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0528030101100",
+  "gross_ac": 5.97,
+  "frontage_ft": 138,
+  "envelope_ac": 4.6,
+  "fit_sf": 78750,
+  "fit_far": 0.303,
+  "note": "County S-1: 45/25",
+  "angle": 115,
+  "buildings": 8,
+  "sizes": [
+   11750,
+   11750,
+   11500,
+   11500,
+   10500,
+   9250,
+   6750,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M002010100200",
+  "gross_ac": 2.51,
+  "frontage_ft": 654,
+  "envelope_ac": 1.89,
+  "fit_sf": 30000,
+  "fit_far": 0.274,
+  "note": "City of Mauldin C-2: code not read; 25/15 assumed",
+  "angle": 15,
+  "buildings": 4,
+  "sizes": [
+   8000,
+   7750,
+   7250,
+   7000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG02030101702",
+  "gross_ac": 3.27,
+  "frontage_ft": 233,
+  "envelope_ac": 2.22,
+  "fit_sf": 34250,
+  "fit_far": 0.241,
+  "note": "County S-1: 45/25",
+  "angle": 45,
+  "buildings": 4,
+  "sizes": [
+   10000,
+   9500,
+   8000,
+   6750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0334000100104",
+  "gross_ac": 4.9,
+  "frontage_ft": 0,
+  "envelope_ac": 3.87,
+  "fit_sf": 63500,
+  "fit_far": 0.297,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 130,
+  "buildings": 7,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   10000,
+   6000,
+   5750,
+   5750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "WG02030100109",
+  "gross_ac": 4.82,
+  "frontage_ft": 627,
+  "envelope_ac": 3.39,
+  "fit_sf": 54500,
+  "fit_far": 0.26,
+  "note": "County S-1: 45/25",
+  "angle": 100,
+  "buildings": 6,
+  "sizes": [
+   10000,
+   10000,
+   10000,
+   9750,
+   7750,
+   7000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0250000200900",
+  "gross_ac": 4.39,
+  "frontage_ft": 2095,
+  "envelope_ac": 2.28,
+  "fit_sf": 30750,
+  "fit_far": 0.161,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 145,
+  "buildings": 5,
+  "sizes": [
+   6500,
+   6250,
+   6250,
+   6250,
+   5500
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0334000100302",
+  "gross_ac": 2.74,
+  "frontage_ft": 5,
+  "envelope_ac": 2.08,
+  "fit_sf": 35750,
+  "fit_far": 0.3,
+  "note": "City of Fountain Inn C-2: code not read; 25/15 assumed",
+  "angle": 150,
+  "buildings": 4,
+  "sizes": [
+   9750,
+   9750,
+   9500,
+   6750
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0297000100107",
+  "gross_ac": 4.47,
+  "frontage_ft": 318,
+  "envelope_ac": 3.27,
+  "fit_sf": 48000,
+  "fit_far": 0.246,
+  "note": "County I-1: 50 front, 25 side/rear",
+  "angle": 125,
+  "buildings": 4,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "M009010100800",
+  "gross_ac": 4.9,
+  "frontage_ft": 392,
+  "envelope_ac": 4.21,
+  "fit_sf": 72000,
+  "fit_far": 0.337,
+  "note": "City of Mauldin S-1: code not read; 25/15 assumed",
+  "angle": 155,
+  "buildings": 8,
+  "sizes": [
+   12000,
+   12000,
+   12000,
+   12000,
+   6500,
+   6250,
+   6000,
+   5250
+  ]
+ },
+ {
+  "county": "greenville",
+  "parcel": "0323030102800",
+  "gross_ac": 4.13,
+  "frontage_ft": 786,
+  "envelope_ac": 1.68,
+  "fit_sf": 5500,
+  "fit_far": 0.031,
+  "note": "Simpsonville: 20/20",
+  "angle": 10,
+  "buildings": 1,
+  "sizes": [
+   5500
+  ]
+ }
+]

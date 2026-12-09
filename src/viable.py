@@ -92,7 +92,7 @@ def main(folder, do_fit):
         for i, r in enumerate(pre):
             f, s, res, note = setbacks(r)
             jobs.append(("lexington" if r.county == "Lexington" else "greenville", r.parcel_ids.replace(" ", ""), f, s, res,
-                         note, f"/tmp/claude-0/s/932710149544/scratchpad/tf_{i}.json"))
+                         note, f"/tmp/claude-0/s/932710149544/scratchpad/tf_{folder.name}_{i}.json"))
         print("test-fitting", len(jobs), "parcels", flush=True)
         with ProcessPoolExecutor(6) as ex:
             for j, res in zip(jobs, ex.map(fit_one, jobs)):

@@ -185,7 +185,7 @@ def site_page(r, img):
 <section class="page">
   <div class="hdr"><div class="badge">{int(r['rank'])}</div>
     <div><div class="title">{e(r.address)}, {e(r.city)}</div>
-    <div class="sub">{e(r.submarket)} submarket · {e(r.county)} County · <a href="{e(r.map)}">Google Maps</a></div>
+    <div class="sub">{e(r.submarket)} submarket · {e(r.county)} County · <a href="{e(r["map"])}">Google Maps</a></div>
     <div style="margin-top:3pt">{chips(r)}</div></div></div>
   <div class="media">
     <img src="{img}/{int(r.costar_id)}_aerial.jpg" alt="Aerial">
