@@ -73,10 +73,11 @@ def run(sites, out_path="data/testfit.json"):
     out = []
     for county, pid, front, side, resi, note in sites:
         url, key = (LEX, "TMS") if county == "lexington" else (GVL, "PIN")
-        f = fetch(url, where=f"{key}='{pid}'")[0]
-        P4 = shape(f["geometry"]); c = P4.centroid
+        ids = [x.strip() for x in str(pid).split(";") if x.strip()]
+        fs = fetch(url, where=f"{key} IN ({','.join(repr(i) for i in ids)})")
+        P4 = unary_union([shape(f["geometry"]) for f in fs]).buffer(0); c = P4.centroid
         b = P4.buffer(0.002).bounds
-        nb = [n for n in fetch(url, env=b, fields=key + (",PropTypeDesc" if county == "lexington" else ",LANDUSE")) if n["properties"][key] != pid]
+        nb = [n for n in fetch(url, env=b, fields=key + (",PropTypeDesc" if county == "lexington" else ",LANDUSE")) if n["properties"][key] not in ids]
         P = to_ft(P4, c.y, c.x)
         N = [to_ft(shape(n["geometry"]), c.y, c.x) for n in nb if n.get("geometry")]
         shared = unary_union([n.buffer(6) for n in N]) if N else Polygon()

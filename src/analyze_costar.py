@@ -225,6 +225,8 @@ def tier(r):
 
 def main(path):
     df = pd.read_excel(path)
+    global OUT
+    if len(sys.argv) > 2: OUT = Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
     rows = []
     for _, x in df.iterrows():
         price = num(x.get("For Sale Price"))
@@ -237,6 +239,7 @@ def main(path):
                          last_sale_price=num(x.get("Last Sale Price")),
                          last_sale_date=str(x.get("Last Sale Date"))[:10] if pd.notna(x.get("Last Sale Date")) else "",
                          broker=x.get("Sales Company"), contact=x.get("Sales Contact"), phone=x.get("Sales Contact Phone"),
+                         costar_acres=num(x.get("Land Area (AC)")),
                          name_acres=name_acres(x.get("Property Name"), x.get("Property Address"))))
 
     def work(r):
@@ -247,7 +250,7 @@ def main(path):
                 else: r["match_error"] = "no county parcel at pin or parcel number"
             except Exception as e:  # noqa: BLE001
                 r["match_error"] = f"GIS error: {e}"[:120]
-        g, n = r.get("gis_acres"), r.get("name_acres")
+        g, n = r.get("gis_acres"), (r.get("costar_acres") or r.get("name_acres"))
         r["acreage_note"] = ""
         if g and n and g > 1.25 * n:
             r["acreage_note"] = f"carve-out: listing {n} ac of {g} ac parcel(s)"
